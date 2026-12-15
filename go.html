@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Redirecting...</title>
+</head>
+<body>
+<script>
+const DEFAULT_LINK = "https://safeoffers.pro" + "/a/qxwmZi23GcoE10";
+
+const COUNTRY_LINKS = {
+  pl: DEFAULT_LINK,
+  nl: DEFAULT_LINK,
+  be: DEFAULT_LINK,
+  sv: DEFAULT_LINK,
+  pt: DEFAULT_LINK,
+  fr: DEFAULT_LINK,
+  es: DEFAULT_LINK,
+  it: DEFAULT_LINK
+};
+
+const params = new URLSearchParams(window.location.search);
+const c = (params.get('c') || 'eu').toLowerCase().replace(/[^a-z]/g, '') || 'eu';
+const b = (params.get('b') || '1').replace(/[^0-9]/g, '') || '1';
+
+const target = COUNTRY_LINKS[c] || DEFAULT_LINK;
+const sep = target.indexOf('?') !== -1 ? '&' : '?';
+const finalUrl = target + sep + 'ml_sub1=' + encodeURIComponent(c) + '&ml_sub2=btn_' + encodeURIComponent(b);
+
+window.location.replace(finalUrl);
+</script>
+</body>
+</html>
+
+
