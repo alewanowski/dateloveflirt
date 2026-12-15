@@ -141,7 +141,7 @@ const OWNER_NAME = "DatingLoveFlirt.eu Administration";
 const OWNER_ADDRESS = "Łódź, Poland (EU)";
 const MY_EMAIL = "fullautback@gmail.com";
 const OFFERS = {
-  smartlink: "https://safeoffers.pro/a/qxwmZi23GcoE10"
+    smartlink: "go.html"
 };
 
 const TEXTS = {
@@ -666,7 +666,10 @@ function render() {
 
     const btn = document.createElement('a');
     btn.className = 'btn';
-    btn.href = item.link;
+        btn.href = item.link +
+      '?c=' + encodeURIComponent(currentCountry) +
+      '&b=' + (i + 1);
+
     btn.target = '_blank';
     btn.rel = 'nofollow sponsored noopener';
     btn.textContent = t.btn;
