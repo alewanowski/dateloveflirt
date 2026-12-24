@@ -170,9 +170,7 @@
 const OWNER_NAME = "DatingLoveFlirt.eu Administration";
 const OWNER_ADDRESS = "Łódź, Poland (EU)";
 const MY_EMAIL = "fullautback@gmail.com";
-const OFFERS = {
-    smartlink: "/go.html"
-};
+const OFFERS = { smartlink: "/go.html" };
 
 const TEXTS = {
   en: {
@@ -224,9 +222,7 @@ const TEXTS = {
     d_free: "Kategoria: Platformy czatu online i szybkich znajomości dla dorosłych (18+).",
     d_40plus: "Kategoria: Serwisy randkowe skierowane do dojrzałych singli 40+.",
     d_safe: "Kategoria: Nowoczesne platformy randkowe z narzędziami moderacji profili."
-  }
-};
-Object.assign(TEXTS, {
+  },
   nl: {
     title: "Datingoverzicht in de EU (2026)",
     sub: "Selecteer hieronder uw land om datingcategorieën te bekijken (alleen 18+).",
@@ -276,9 +272,7 @@ Object.assign(TEXTS, {
     d_free: "Kategori: Onlinechatt och lokala kontaktplattformar (18+).",
     d_40plus: "Kategori: Dejtingportaler anpassade för singlar 40+.",
     d_safe: "Kategori: Moderna dejtingplattformar med profilmoderering."
-  }
-});
-Object.assign(TEXTS, {
+  },
   pt: {
     title: "Diretório de Sites de Encontros na UE (2026)",
     sub: "Selecione o seu país abaixo para ver categorias para adultos (apenas 18+).",
@@ -328,9 +322,7 @@ Object.assign(TEXTS, {
     d_free: "Catégorie : Chat en ligne et rencontres locales pour adultes (18+).",
     d_40plus: "Catégorie : Portails dédiés aux célibataires de 40 ans et plus.",
     d_safe: "Catégorie : Plateformes modernes avec outils de modération."
-  }
-});
-Object.assign(TEXTS, {
+  },
   es: {
     title: "Directorio de sitios de citas en la UE (2026)",
     sub: "Selecciona tu país abajo (solo mayores de 18 años).",
@@ -380,9 +372,7 @@ Object.assign(TEXTS, {
     d_free: "Categoria: Chat online e incontri locali per adulti (18+).",
     d_40plus: "Categoria: Portali dedicati ai single over 40.",
     d_safe: "Categoria: Piattaforme moderne con strumenti di moderazione."
-  }
-});
-Object.assign(TEXTS, {
+  },
   cs: {
     title: "Katalog seznamek v EU (2026)",
     sub: "Vyberte svou zemi níže (pouze 18+).",
@@ -432,9 +422,7 @@ Object.assign(TEXTS, {
     d_free: "Kategória: Online chat és helyi ismerkedés felnőtteknek (18+).",
     d_40plus: "Kategória: 40 feletti egyedülállóknak szóló portálok.",
     d_safe: "Kategória: Modern platformok profilmoderációs eszközökkel."
-  }
-});
-Object.assign(TEXTS, {
+  },
   ro: {
     title: "Director site-uri de matrimoniale din UE (2026)",
     sub: "Selectați țara dvs. mai jos (doar 18+).",
@@ -484,9 +472,7 @@ Object.assign(TEXTS, {
     d_free: "Категория: Онлайн чат и местни запознанства за възрастни (18+).",
     d_40plus: "Категория: Портали за необвързани над 40+ години.",
     d_safe: "Категория: Модерни платформи с инструменти за модерация."
-  }
-});
-Object.assign(TEXTS, {
+  },
   el: {
     title: "Κατάλογος sites γνωριμιών στην ΕΕ (2026)",
     sub: "Επιλέξτε τη χώρα σας παρακάτω (μόνο 18+).",
@@ -537,7 +523,8 @@ Object.assign(TEXTS, {
     d_40plus: "Kategorija: Portali namenjeni samcima 40+.",
     d_safe: "Kategorija: Moderne platforme sa alatima za moderaciju."
   }
-});
+};
+
 const COUNTRY_DATA = {
   eu: [
     { name: "Serious Relationships EU (18+)", type: "d_serious", link: OFFERS.smartlink },
@@ -587,9 +574,7 @@ const COUNTRY_DATA = {
     { name: "Flirt & Chat Local FR (18+)", type: "d_popular", link: OFFERS.smartlink },
     { name: "Célibataires 40+ FR", type: "d_40plus", link: OFFERS.smartlink },
     { name: "Sites de Rencontres FR (18+)", type: "d_safe", link: OFFERS.smartlink }
-  ]
-};
-Object.assign(COUNTRY_DATA, {
+  ],
   es: [
     { name: "Parejas Estables ES (18+)", type: "d_serious", link: OFFERS.smartlink },
     { name: "Relación Seria ES (18+)", type: "d_serious", link: OFFERS.smartlink },
@@ -646,7 +631,8 @@ Object.assign(COUNTRY_DATA, {
     { name: "Samci 40+ RS", type: "d_40plus", link: OFFERS.smartlink },
     { name: "Online Upoznavanje RS (18+)", type: "d_safe", link: OFFERS.smartlink }
   ]
-});
+};
+
 let currentCountry = 'eu', currentLang = 'en';
 
 function render() {
@@ -696,10 +682,7 @@ function render() {
 
     const btn = document.createElement('a');
     btn.className = 'btn';
-    btn.href = item.link +
-      '?c=' + encodeURIComponent(currentCountry) +
-      '&b=' + (i + 1);
-
+    btn.href = item.link + '?c=' + encodeURIComponent(currentCountry) + '&b=' + (i + 1);
     btn.target = '_blank';
     btn.rel = 'nofollow sponsored noopener';
     btn.textContent = t.btn;
