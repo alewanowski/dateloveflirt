@@ -74,8 +74,8 @@
     <h2 id="age-h">18+ Adult Content Warning</h2>
     <p id="age-p" style="font-size: 14px; line-height: 1.5;"></p>
     <div class="modal-btns">
-      <button id="age-yes" class="btn" onclick="confirmAge()">I am 18+</button>
-      <button id="age-no" class="btn-gray" onclick="window.location.href='https://google.com'">Exit</button>
+      <button id="age-yes" class="btn" onclick="confirmAge()">I am 18+ (Enter)</button>
+      <button id="age-no" class="btn-gray" onclick="window.location.href='https://google.com'">Under 18 (Exit)</button>
     </div>
   </div>
 </div>
@@ -101,8 +101,8 @@
 <header>
   <div><a href="/" class="logo">EU-Dating</a><span class="b18">18+</span></div>
   <div class="controls">
-    <select id="countrySelect" onchange="handleCountry(this.value)">
-      <option value="eu">🇪🇺 All EU Countries</option>
+    <select id="countrySelect" onchange="goCountry(this.value)">
+      <option value="eu" selected>🇪🇺 All EU Countries</option>
       <option value="pl">🇵🇱 Polska</option>
       <option value="nl">🇳🇱 Nederland</option>
       <option value="be">🇧🇪 België / Belgique</option>
@@ -119,7 +119,7 @@
       <option value="sr">🇷🇸 Srbija</option>
     </select>
     <select id="langSelect" onchange="changeLang(this.value)">
-      <option value="en">EN</option><option value="pl">PL</option><option value="nl">NL</option>
+      <option value="en" selected>EN</option><option value="pl">PL</option><option value="nl">NL</option>
       <option value="sv">SV</option><option value="pt">PT</option><option value="fr">FR</option>
       <option value="es">ES</option><option value="it">IT</option><option value="cs">CS</option>
       <option value="hu">HU</option><option value="ro">RO</option><option value="bg">BG</option>
@@ -133,21 +133,21 @@
   <p id="t-sub" style="color: #555; font-size: 14px; margin-bottom: 12px;">Select your country below (18+ only).</p>
 
   <div class="flags" id="flagBar">
-    <a class="f-btn active" data-c="eu" href="/" onclick="event.preventDefault(); pickCountry('eu')">🇪🇺 EU</a>
+    <a class="f-btn active" data-c="eu" href="/">🇪🇺 EU</a>
     <a class="f-btn" data-c="pl" href="/pl/">🇵🇱 PL</a>
-    <a class="f-btn" data-c="nl" href="/nl/" onclick="event.preventDefault(); pickCountry('nl')">🇳🇱 NL</a>
-    <a class="f-btn" data-c="be" href="/be/" onclick="event.preventDefault(); pickCountry('be')">🇧🇪 BE</a>
-    <a class="f-btn" data-c="sv" href="/sv/" onclick="event.preventDefault(); pickCountry('sv')">🇸🇪 SE</a>
-    <a class="f-btn" data-c="pt" href="/pt/" onclick="event.preventDefault(); pickCountry('pt')">🇵🇹 PT</a>
-    <a class="f-btn" data-c="fr" href="/fr/" onclick="event.preventDefault(); pickCountry('fr')">🇫🇷 FR</a>
-    <a class="f-btn" data-c="es" href="/es/" onclick="event.preventDefault(); pickCountry('es')">🇪🇸 ES</a>
-    <a class="f-btn" data-c="it" href="/it/" onclick="event.preventDefault(); pickCountry('it')">🇮🇹 IT</a>
-    <a class="f-btn" data-c="cs" href="/cs/" onclick="event.preventDefault(); pickCountry('cs')">🇨🇿 CZ</a>
-    <a class="f-btn" data-c="hu" href="/hu/" onclick="event.preventDefault(); pickCountry('hu')">🇭🇺 HU</a>
-    <a class="f-btn" data-c="ro" href="/ro/" onclick="event.preventDefault(); pickCountry('ro')">🇷🇴 RO</a>
-    <a class="f-btn" data-c="bg" href="/bg/" onclick="event.preventDefault(); pickCountry('bg')">🇧🇬 BG</a>
-    <a class="f-btn" data-c="el" href="/el/" onclick="event.preventDefault(); pickCountry('el')">🇬🇷 GR</a>
-    <a class="f-btn" data-c="sr" href="/sr/" onclick="event.preventDefault(); pickCountry('sr')">🇷🇸 RS</a>
+    <a class="f-btn" data-c="nl" href="/nl/">🇳🇱 NL</a>
+    <a class="f-btn" data-c="be" href="/be/">🇧🇪 BE</a>
+    <a class="f-btn" data-c="sv" href="/sv/">🇸🇪 SE</a>
+    <a class="f-btn" data-c="pt" href="/pt/">🇵🇹 PT</a>
+    <a class="f-btn" data-c="fr" href="/fr/">🇫🇷 FR</a>
+    <a class="f-btn" data-c="es" href="/es/">🇪🇸 ES</a>
+    <a class="f-btn" data-c="it" href="/it/">🇮🇹 IT</a>
+    <a class="f-btn" data-c="cs" href="/cs/">🇨🇿 CZ</a>
+    <a class="f-btn" data-c="hu" href="/hu/">🇭🇺 HU</a>
+    <a class="f-btn" data-c="ro" href="/ro/">🇷🇴 RO</a>
+    <a class="f-btn" data-c="bg" href="/bg/">🇧🇬 BG</a>
+    <a class="f-btn" data-c="el" href="/el/">🇬🇷 GR</a>
+    <a class="f-btn" data-c="sr" href="/sr/">🇷🇸 RS</a>
   </div>
 
   <div id="t-disclosure" class="ad-disclosure"></div>
@@ -709,12 +709,8 @@ function render() {
   });
 }
 
-function handleCountry(country) {
-  if (country === 'pl') {
-    window.location.href = '/pl/';
-    return;
-  }
-  pickCountry(country);
+function goCountry(country) {
+  window.location.href = country === 'eu' ? '/' : '/' + country + '/';
 }
 
 function pickCountry(country) {
@@ -767,7 +763,13 @@ if (!sessionStorage.getItem('age_verified_18')) document.getElementById('ageModa
 if (!localStorage.getItem('cookies_choice')) document.getElementById('cookieBar').style.display = 'flex';
 
 const bLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
-if (COUNTRY_DATA[bLang]) { pickCountry(bLang); } else { if (TEXTS[bLang]) { currentLang = bLang; document.getElementById('langSelect').value = bLang; } render(); }
+if (!sessionStorage.getItem('geo_checked') && COUNTRY_DATA[bLang] && bLang !== 'eu') {
+  sessionStorage.setItem('geo_checked', '1');
+  window.location.replace('/' + bLang + '/');
+} else {
+  sessionStorage.setItem('geo_checked', '1');
+  pickCountry('eu');
+}
 </script>
 </body>
 </html>
