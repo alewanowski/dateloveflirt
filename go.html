@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -8,7 +7,33 @@
 </head>
 <body>
 <script>
-const DEFAULT_LINK = "https://safeoffers.pro" + "/a/qxwmZi23GcoE10";
+const DEFAULT_LINK = "https://safeoffers.pro" + "/a/opwmZ123Gce810";
+
+const DIRECT_OFFERS = {
+  // Польша (PL): кнопка 1 (Отношения), кнопка 3 (Флирт), кнопка 4 (40+)
+  pl_1: DEFAULT_LINK,
+  pl_3: DEFAULT_LINK,
+  pl_4: DEFAULT_LINK,
+
+  // Нидерланды (NL)
+  nl_1: DEFAULT_LINK,
+  nl_3: DEFAULT_LINK,
+  nl_4: DEFAULT_LINK,
+
+  // Бельгия (BE)
+  be_1: DEFAULT_LINK,
+  be_3: DEFAULT_LINK,
+
+  // Швеция (SV)
+  sv_1: DEFAULT_LINK,
+  sv_3: DEFAULT_LINK,
+
+  // Франция (FR), Испания (ES), Италия (IT), Португалия (PT)
+  fr_4: DEFAULT_LINK,
+  es_4: DEFAULT_LINK,
+  it_1: DEFAULT_LINK,
+  pt_4: DEFAULT_LINK
+};
 
 const COUNTRY_LINKS = {
   pl: DEFAULT_LINK,
@@ -18,14 +43,21 @@ const COUNTRY_LINKS = {
   pt: DEFAULT_LINK,
   fr: DEFAULT_LINK,
   es: DEFAULT_LINK,
-  it: DEFAULT_LINK
+  it: DEFAULT_LINK,
+  cs: DEFAULT_LINK,
+  hu: DEFAULT_LINK,
+  ro: DEFAULT_LINK,
+  bg: DEFAULT_LINK,
+  el: DEFAULT_LINK,
+  sr: DEFAULT_LINK
 };
 
 const params = new URLSearchParams(window.location.search);
 const c = (params.get('c') || 'eu').toLowerCase().replace(/[^a-z]/g, '') || 'eu';
 const b = (params.get('b') || '1').replace(/[^0-9]/g, '') || '1';
 
-const target = COUNTRY_LINKS[c] || DEFAULT_LINK;
+const specificKey = c + '_' + b;
+const target = DIRECT_OFFERS[specificKey] || COUNTRY_LINKS[c] || DEFAULT_LINK;
 const sep = target.indexOf('?') !== -1 ? '&' : '?';
 const finalUrl = target + sep + 'ml_sub1=' + encodeURIComponent(c) + '&ml_sub2=btn_' + encodeURIComponent(b);
 
@@ -33,5 +65,3 @@ window.location.replace(finalUrl);
 </script>
 </body>
 </html>
-
-
