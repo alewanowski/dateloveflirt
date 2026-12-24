@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /go.html
+Sitemap: datingloveflirt.eu/sitemap.xml
