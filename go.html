@@ -7,59 +7,83 @@
 </head>
 <body>
 <script>
-const DEFAULT_LINK = "https://safeoffers.pro" + "/a/opwmZ123Gce810";
+const SL_ONEAMOUR = "https://goradar.xyz" + "/a/zpVyXC4j84t1oG6";
+const SL_MAINSTREAM = "https://safeoffers.pro" + "/a/qxwmZi23GcoE10";
+const DEFAULT_LINK = SL_ONEAMOUR;
 
 const DIRECT_OFFERS = {
-  // Польша (PL): 1 - Blink-Match, 2 - Erodate, 3 - OnlyFlirts, 4 - Soczyste Milfy, 5 - SingleFlirt
+  // Польша (PL) — все 5 кнопок на прямых офферах
   pl_1: "https://safeoffers.pro" + "/a/XDm25tOznvcEmnQ",
   pl_2: "https://direct-promo.pro" + "/a/W6kXqHyRDOHzmvg",
   pl_3: "https://safeoffers.pro" + "/a/68L49CG9X9ClxXD",
   pl_4: "https://safeoffers.pro" + "/a/mZlgyUR3wYsVQKE",
   pl_5: "https://goradar.xyz" + "/a/YEoN5T6ZozIrMPW",
 
-  // Нидерланды (NL): 1 - Findepartner, 3 - RealSexClub 25+, 4 - MilfFinder 45+
+  // Нидерланды (NL)
   nl_1: "https://goradar.xyz" + "/a/W6kXqHDv4Eiz1yr",
+  nl_2: SL_MAINSTREAM,
   nl_3: "https://goradar.xyz" + "/a/wpMvrCyWqPt4x33",
   nl_4: "https://goradar.xyz" + "/a/OYVz8TvyWlUJApR",
+  nl_5: SL_ONEAMOUR,
 
-  // Бельгия (BE): 1 - Vindliefde, 3 - SnapDate
+  // Бельгия (BE)
   be_1: "https://goradar.xyz" + "/a/wpMvrCyOXYc4x3V",
+  be_2: SL_MAINSTREAM,
   be_3: "https://goradar.xyz" + "/a/v2KrZCLjvwcgyZz",
+  be_4: SL_ONEAMOUR,
+  be_5: SL_MAINSTREAM,
 
-  // Швеция (SV): 1 - Sparkmeets, 3 - Meet-n-Hook
+  // Швеция (SV)
   sv_1: "https://goradar.xyz" + "/a/ADjg1tEmMRiJ2k3",
+  sv_2: SL_MAINSTREAM,
   sv_3: "https://safeoffers.pro" + "/a/VOgKQigkMQcNWgD",
+  sv_4: SL_ONEAMOUR,
+  sv_5: SL_MAINSTREAM,
 
-  // Франция (FR): 1 - Instacoquines, 4 - MilfFinder 45+
+  // Франция (FR)
   fr_1: "https://safeoffers.pro" + "/a/VOgKQigRlGHNWNL",
+  fr_2: SL_MAINSTREAM,
+  fr_3: SL_ONEAMOUR,
   fr_4: "https://goradar.xyz" + "/a/4xEPLilvNXSzjzA",
+  fr_5: SL_MAINSTREAM,
 
-  // Испания (ES): 1 - Despacitas, 4 - MilfFinder 45+
+  // Испания (ES)
   es_1: "https://safeoffers.pro" + "/a/VOgKQigRlRuNWgz",
+  es_2: SL_MAINSTREAM,
+  es_3: SL_ONEAMOUR,
   es_4: "https://goradar.xyz" + "/a/n5njOtmY87Szp4N",
+  es_5: SL_MAINSTREAM,
 
-  // Италия (IT): 1 - Incontrieleganti
+  // Италия (IT)
   it_1: "https://safeoffers.pro" + "/a/4xEPLilvJ1czjo3",
+  it_2: SL_MAINSTREAM,
+  it_3: SL_ONEAMOUR,
+  it_4: SL_MAINSTREAM,
+  it_5: SL_ONEAMOUR,
 
-  // Португалия (PT): 4 - MilfFinder 45+
-  pt_4: "https://goradar.xyz" + "/a/xkOw1Tx3YLf02Ng"
+  // Португалия (PT)
+  pt_1: SL_MAINSTREAM,
+  pt_2: SL_ONEAMOUR,
+  pt_3: SL_MAINSTREAM,
+  pt_4: "https://goradar.xyz" + "/a/xkOw1Tx3YLf02Ng",
+  pt_5: SL_ONEAMOUR
 };
 
 const COUNTRY_LINKS = {
-  pl: DEFAULT_LINK,
-  nl: DEFAULT_LINK,
-  be: DEFAULT_LINK,
-  sv: DEFAULT_LINK,
-  pt: DEFAULT_LINK,
-  fr: DEFAULT_LINK,
-  es: DEFAULT_LINK,
-  it: DEFAULT_LINK,
-  cs: DEFAULT_LINK,
-  hu: DEFAULT_LINK,
-  ro: DEFAULT_LINK,
-  bg: DEFAULT_LINK,
-  el: DEFAULT_LINK,
-  sr: DEFAULT_LINK
+  pl: SL_ONEAMOUR,
+  nl: SL_ONEAMOUR,
+  be: SL_ONEAMOUR,
+  sv: SL_ONEAMOUR,
+  pt: SL_ONEAMOUR,
+  fr: SL_ONEAMOUR,
+  es: SL_ONEAMOUR,
+  it: SL_ONEAMOUR,
+  cs: SL_ONEAMOUR,
+  hu: SL_ONEAMOUR,
+  ro: SL_ONEAMOUR,
+  bg: SL_ONEAMOUR,
+  el: SL_ONEAMOUR,
+  sr: SL_ONEAMOUR
 };
 
 const params = new URLSearchParams(window.location.search);
