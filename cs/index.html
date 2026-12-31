@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="cs">
 <head>
 <meta charset="UTF-8">
 <meta name="mylead-verification" content="cb3b4b33e17c8d3accb058ba70ab6074">
@@ -93,13 +93,7 @@
       <option value="el">🇬🇷 Ελλάδα</option>
       <option value="sr">🇷🇸 Srbija</option>
     </select>
-    <select id="langSelect" onchange="changeLang(this.value)">
-      <option value="en">EN</option><option value="pl">PL</option>
-      <option value="pt">PT</option>
-      <option value="cs">CS</option>
-      <option value="hu">HU</option><option value="ro">RO</option><option value="bg">BG</option>
-      <option value="el">EL</option><option value="sr">SR</option>
-    </select>
+    
   </div>
 </header>
 
@@ -108,17 +102,16 @@
   <p id="t-sub" style="color: #555; font-size: 14px; margin-bottom: 12px;">Select your country below (18+ only).</p>
 
   <div class="flags" id="flagBar">
-    <a class="f-btn  data-c="eu" href="/">🇪🇺 EU</a>
+    <a class="f-btn"  data-c="eu" href="/">🇪🇺 EU</a>
     <a class="f-btn" data-c="pl" href="/pl/">🇵🇱 PL</a>
     <a class="f-btn" data-c="pt" href="/pt/">🇵🇹 PT</a>
-    <a class="f-btn" active" data-c="cs" href="/cs/">🇨🇿 CZ</a>
+    <a class="f-btn active" data-c="cs" href="/cs/">🇨🇿 CZ</a>
     <a class="f-btn" data-c="hu" href="/hu/">🇭🇺 HU</a>
     <a class="f-btn" data-c="ro" href="/ro/">🇷🇴 RO</a>
     <a class="f-btn" data-c="bg" href="/bg/">🇧🇬 BG</a>
     <a class="f-btn" data-c="el" href="/el/">🇬🇷 GR</a>
     <a class="f-btn" data-c="sr" href="/sr/">🇷🇸 RS</a>
   </div>
-
   <div id="t-disclosure" class="ad-disclosure"></div>
   <div id="list"></div>
 </div>
@@ -195,56 +188,6 @@ const TEXTS = {
     d_40plus: "Kategoria: Serwisy randkowe skierowane do dojrzałych singli 40+.",
     d_safe: "Kategoria: Nowoczesne platformy randkowe z narzędziami moderacji profili."
   },
-  nl: {
-    title: "Datingoverzicht in de EU (2026)",
-    sub: "Selecteer hieronder uw land om datingcategorieën te bekijken (alleen 18+).",
-    disc: "Advertentie- en affiliatevermelding (EU Omnibus / ACM): Deze commerciële gids bevat betaalde affiliatelinks (advertenties). De volgorde wordt beïnvloed door samenwerkingen. Wij ontvangen mogelijk een commissie zonder extra kosten voor u.",
-    adBadge: "Advertentie / Affiliate link",
-    btn: "Bezoek partnersite →",
-    legalH: "18+ Juridische disclaimer & Notice-and-Takedown (DSA)",
-    legalP: "Commerciële advertentiecatalogus uitsluitend voor volwassenen (18+). Wij zijn geen eigenaar van externe websites en aanvaarden geen aansprakelijkheid voor inhoud van derden. Meldingen (Art. 16 DSA):",
-    mailLbl: "Contact / DSA-contactpunt:",
-    impLink: "Uitgeversgegevens",
-    privLink: "Privacy & Cookies (AVG / GDPR)",
-    termsLink: "Gebruiksvoorwaarden",
-    ageH: "18+ Waarschuwing voor volwassen inhoud",
-    ageP: "Deze catalogus bevat commerciële links naar datingsites voor volwassenen (18+). Door verder te gaan bevestigt u dat u minimaal 18 jaar oud bent.",
-    ageYes: "Ik ben 18+ (Doorgaan)",
-    ageNo: "Jonger dan 18 (Verlaten)",
-    cookP: "Wij gebruiken noodzakelijke cookies en, met uw toestemming, affiliatiecookies om uitgaande klikken te meten.",
-    cookNec: "Alleen noodzakelijk",
-    cookAll: "Alles accepteren",
-    d_serious: "Categorie: Matchmaking en datingplatforms voor serieuze relaties.",
-    d_popular: "Categorie: Algemene datingcommunities met regionale zoekfilters.",
-    d_free: "Categorie: Online chat en lokale contactplatforms voor volwassenen (18+).",
-    d_40plus: "Categorie: Datingportals speciaal voor singles van 40+.",
-    d_safe: "Categorie: Moderne datingplatforms met profielmoderatie."
-  },
-  sv: {
-    title: "Dejtingsidor i EU – Katalog (2026)",
-    sub: "Välj ditt land nedan för att se kategorier för vuxna (endast 18+).",
-    disc: "Annons- och affiliatemärkning (EU Omnibus / Konsumentverket): Denna kommersiella katalog innehåller betalda affiliatelänkar (reklam). Ordningen påverkas av samarbeten. Vi kan få provision utan extra kostnad för dig.",
-    adBadge: "Annons / Reklamlänk",
-    btn: "Besök partnersida →",
-    legalH: "18+ Ansvarsfriskrivning & Notice-and-Takedown (DSA)",
-    legalP: "Kommersiell annonskatalog endast för vuxna (18+). Vi driver inte externa webbplatser och ansvarar inte för tredje parts innehåll. Anmälan enligt DSA (Art. 16):",
-    mailLbl: "Kontakt / DSA-kontaktpunkt:",
-    impLink: "Utgivarinformation",
-    privLink: "Integritet & Cookies (GDPR)",
-    termsLink: "Användarvillkor",
-    ageH: "18+ Varning för vuxeninnehåll",
-    ageP: "Denna katalog innehåller kommersiella länkar till dejtingtjänster (endast 18+). Genom att gå vidare bekräftar du att du är minst 18 år.",
-    ageYes: "Jag är 18+ (Gå vidare)",
-    ageNo: "Under 18 (Lämna)",
-    cookP: "Vi använder nödvändiga cookies och, med ditt samtycke, affiliatecookies för att mäta utgående klick.",
-    cookNec: "Endast nödvändiga",
-    cookAll: "Acceptera alla",
-    d_serious: "Kategori: Matchmaking och dejtingplattformar för seriösa relationer.",
-    d_popular: "Kategori: Stora dejtingcommunities med lokala sökfilter.",
-    d_free: "Kategori: Onlinechatt och lokala kontaktplattformar (18+).",
-    d_40plus: "Kategori: Dejtingportaler anpassade för singlar 40+.",
-    d_safe: "Kategori: Moderna dejtingplattformar med profilmoderering."
-  },
   pt: {
     title: "Diretório de Sites de Encontros na UE (2026)",
     sub: "Selecione o seu país abaixo para ver categorias para adultos (apenas 18+).",
@@ -269,81 +212,6 @@ const TEXTS = {
     d_free: "Categoria: Chat online e plataformas sociais locais para adultos (18+).",
     d_40plus: "Categoria: Portais de encontros dedicados a solteiros 40+.",
     d_safe: "Categoria: Plataformas modernas com ferramentas de moderação."
-  },
-  fr: {
-    title: "Répertoire des sites de rencontres dans l'UE (2026)",
-    sub: "Sélectionnez votre pays ci-dessous (18+ uniquement).",
-    disc: "Mention publicitaire (Directive Omnibus / Affiliation) : Ce répertoire contient des liens affiliés (publicité). Le classement dépend de partenariats commerciaux. Nous percevons une commission sans frais supplémentaires pour vous.",
-    adBadge: "Publicité / Lien affilié",
-    btn: "Visiter le site partenaire →",
-    legalH: "18+ Mentions légales et Notice-and-Takedown (DSA)",
-    legalP: "Répertoire publicitaire réservé aux adultes (18+). Nous ne sommes pas propriétaires des sites externes et déclinons toute responsabilité quant à leur contenu. Signalement (Art. 16 DSA) :",
-    mailLbl: "Contact / Point de contact DSA :",
-    impLink: "Mentions légales",
-    privLink: "Confidentialité & Cookies (RGPD)",
-    termsLink: "Conditions d'utilisation",
-    ageH: "18+ Avertissement contenu adulte",
-    ageP: "Ce site contient des liens commerciaux vers des sites de rencontres (18+). En entrant, vous confirmez avoir au moins 18 ans.",
-    ageYes: "J'ai 18+ ans (Entrer)",
-    ageNo: "Moins de 18 ans (Quitter)",
-    cookP: "Nous utilisons des cookies essentiels et, avec votre accord, des cookies d'affiliation.",
-    cookNec: "Essentiels uniquement",
-    cookAll: "Tout accepter",
-    d_serious: "Catégorie : Plateformes de rencontres pour relations durables.",
-    d_popular: "Catégorie : Grandes communautés avec recherche locale par ville.",
-    d_free: "Catégorie : Chat en ligne et rencontres locales pour adultes (18+).",
-    d_40plus: "Catégorie : Portails dédiés aux célibataires de 40 ans et plus.",
-    d_safe: "Catégorie : Plateformes modernes avec outils de modération."
-  },
-  es: {
-    title: "Directorio de sitios de citas en la UE (2026)",
-    sub: "Selecciona tu país abajo (solo mayores de 18 años).",
-    disc: "Aviso publicitario (Directiva Omnibus / Afiliados): Este directorio contiene enlaces de afiliados (publicidad). El orden responde a acuerdos comerciales. Podemos recibir una comisión sin coste adicional para ti.",
-    adBadge: "Publicidad / Enlace de afiliado",
-    btn: "Visitar sitio asociado →",
-    legalH: "18+ Aviso legal y Notice-and-Takedown (DSA)",
-    legalP: "Directorio publicitario exclusivo para adultos (18+). No somos propietarios de los sitios externos ni responsables de su contenido. Reportar infracciones (Art. 16 DSA):",
-    mailLbl: "Contacto / Punto de contacto DSA:",
-    impLink: "Aviso legal",
-    privLink: "Privacidad y Cookies (RGPD)",
-    termsLink: "Términos de uso",
-    ageH: "18+ Advertencia de contenido adulto",
-    ageP: "Este sitio contiene enlaces comerciales a servicios de citas (18+). Al entrar, confirmas que tienes al menos 18 años.",
-    ageYes: "Tengo 18+ años (Entrar)",
-    ageNo: "Menor de 18 (Salir)",
-    cookP: "Usamos cookies esenciales y, con tu consentimiento, cookies de seguimiento de afiliados.",
-    cookNec: "Solo necesarias",
-    cookAll: "Aceptar todas",
-    d_serious: "Categoría: Plataformas de búsqueda de pareja para relaciones serias.",
-    d_popular: "Categoría: Comunidades activas con búsqueda local por ciudad.",
-    d_free: "Categoría: Chat en línea y contactos locales para adultos (18+).",
-    d_40plus: "Categoría: Portales orientados a solteros mayores de 40 años.",
-    d_safe: "Categoría: Plataformas modernas con herramientas de moderación."
-  },
-  it: {
-    title: "Directory siti di incontri nell'UE (2026)",
-    sub: "Seleziona il tuo paese qui sotto (solo 18+).",
-    disc: "Informativa pubblicitaria (Direttiva Omnibus / Affiliazione): Questa directory contiene link di affiliazione (pubblicità). L'ordine dipende da accordi commerciali. Potremmo ricevere una commissione senza costi aggiuntivi per te.",
-    adBadge: "Pubblicità / Link affiliato",
-    btn: "Visita sito partner →",
-    legalH: "18+ Note legali e Notice-and-Takedown (DSA)",
-    legalP: "Directory pubblicitaria riservata ai maggiorenni (18+). Non siamo proprietari dei siti esterni e non siamo responsabili dei loro contenuti. Segnalazioni (Art. 16 DSA):",
-    mailLbl: "Contatto / Punto di contatto DSA:",
-    impLink: "Note legali",
-    privLink: "Privacy e Cookie (GDPR)",
-    termsLink: "Termini di utilizzo",
-    ageH: "18+ Avviso contenuti per adulti",
-    ageP: "Questo sito contiene link commerciali a servizi di incontri (solo 18+). Entrando confermi di avere almeno 18 anni.",
-    ageYes: "Ho 18+ anni (Entra)",
-    ageNo: "Meno di 18 anni (Esci)",
-    cookP: "Utilizziamo cookie tecnici e, previo consenso, cookie di tracciamento affiliati.",
-    cookNec: "Solo necessari",
-    cookAll: "Accetta tutti",
-    d_serious: "Categoria: Piattaforme per relazioni serie e durature.",
-    d_popular: "Categoria: Ampie community con ricerca locale per città.",
-    d_free: "Categoria: Chat online e incontri locali per adulti (18+).",
-    d_40plus: "Categoria: Portali dedicati ai single over 40.",
-    d_safe: "Categoria: Piattaforme moderne con strumenti di moderazione."
   },
   cs: {
     title: "Katalog seznamek v EU (2026)",
@@ -512,54 +380,12 @@ const COUNTRY_DATA = {
     { name: "Dojrzałe Randki 40+ PL", type: "d_40plus", link: OFFERS.smartlink },
     { name: "Portale Randkowe Online PL (18+)", type: "d_safe", link: OFFERS.smartlink }
   ],
-  nl: [
-    { name: "Serieuze Relaties NL (18+)", type: "d_serious", link: OFFERS.smartlink },
-    { name: "Matchmaking Platforms NL (18+)", type: "d_serious", link: OFFERS.smartlink },
-    { name: "Lokaal Flirt & Chat NL (18+)", type: "d_popular", link: OFFERS.smartlink },
-    { name: "Singles 40+ Nederland", type: "d_40plus", link: OFFERS.smartlink },
-    { name: "Online Dating Portals NL (18+)", type: "d_safe", link: OFFERS.smartlink }
-  ],
-  be: [
-    { name: "Serieuze Relaties / Rencontres BE (18+)", type: "d_serious", link: OFFERS.smartlink },
-    { name: "Matchmaking België / Belgique (18+)", type: "d_serious", link: OFFERS.smartlink },
-    { name: "Lokaal Flirt & Chat BE (18+)", type: "d_popular", link: OFFERS.smartlink },
-    { name: "Singles 40+ BE", type: "d_40plus", link: OFFERS.smartlink },
-    { name: "Online Dating BE (18+)", type: "d_safe", link: OFFERS.smartlink }
-  ],
-  sv: [
-    { name: "Seriösa Relationer SE (18+)", type: "d_serious", link: OFFERS.smartlink },
-    { name: "Matchmaking Sverige (18+)", type: "d_serious", link: OFFERS.smartlink },
-    { name: "Lokal Flirt & Chatt SE (18+)", type: "d_popular", link: OFFERS.smartlink },
-    { name: "Singlar 40+ Sverige", type: "d_40plus", link: OFFERS.smartlink },
-    { name: "Online Dejting SE (18+)", type: "d_safe", link: OFFERS.smartlink }
-  ],
   pt: [
     { name: "Relacionamentos Sérios PT (18+)", type: "d_serious", link: OFFERS.smartlink },
     { name: "Encontros Duradouros PT (18+)", type: "d_serious", link: OFFERS.smartlink },
     { name: "Flirt e Chat Local PT (18+)", type: "d_popular", link: OFFERS.smartlink },
     { name: "Solteiros 40+ Portugal", type: "d_40plus", link: OFFERS.smartlink },
     { name: "Portais de Encontros PT (18+)", type: "d_safe", link: OFFERS.smartlink }
-  ],
-  fr: [
-    { name: "Rencontres Sérieuses FR (18+)", type: "d_serious", link: OFFERS.smartlink },
-    { name: "Relation Durable FR (18+)", type: "d_serious", link: OFFERS.smartlink },
-    { name: "Flirt & Chat Local FR (18+)", type: "d_popular", link: OFFERS.smartlink },
-    { name: "Célibataires 40+ FR", type: "d_40plus", link: OFFERS.smartlink },
-    { name: "Sites de Rencontres FR (18+)", type: "d_safe", link: OFFERS.smartlink }
-  ],
-  es: [
-    { name: "Parejas Estables ES (18+)", type: "d_serious", link: OFFERS.smartlink },
-    { name: "Relación Seria ES (18+)", type: "d_serious", link: OFFERS.smartlink },
-    { name: "Citas y Chat Local ES (18+)", type: "d_popular", link: OFFERS.smartlink },
-    { name: "Solteros 40+ ES", type: "d_40plus", link: OFFERS.smartlink },
-    { name: "Portales de Citas ES (18+)", type: "d_safe", link: OFFERS.smartlink }
-  ],
-  it: [
-    { name: "Relazioni Serie IT (18+)", type: "d_serious", link: OFFERS.smartlink },
-    { name: "Incontri Seri IT (18+)", type: "d_serious", link: OFFERS.smartlink },
-    { name: "Incontri e Chat Locali IT (18+)", type: "d_popular", link: OFFERS.smartlink },
-    { name: "Single 40+ Italia", type: "d_40plus", link: OFFERS.smartlink },
-    { name: "Portali Incontri IT (18+)", type: "d_safe", link: OFFERS.smartlink }
   ],
   cs: [
     { name: "Vážné Seznámení CZ (18+)", type: "d_serious", link: OFFERS.smartlink },
@@ -676,11 +502,6 @@ function handleCountry(country) {
   }
 }
 
-function changeLang(lang) {
-  currentLang = lang;
-  render();
-}
-
 function confirmAge() {
   sessionStorage.setItem('age_verified_18', 'true');
   document.getElementById('ageModal').style.display = 'none';
@@ -703,7 +524,7 @@ function openLegal(type) {
   ] : type === 'privacy' ? [
     '1. Controller: ' + OWNER_NAME + ' (' + OWNER_ADDRESS + '). Email: ' + MY_EMAIL,
     '2. Legal Basis (Art. 6 GDPR): Technical server logs (IP) are processed under Art. 6(1)(f). Affiliate redirect cookies are set under Art. 6(1)(a) (consent).',
-    '3. Your Rights: Right to access, erasure, restriction, and complaint to your supervisory authority (UODO in Poland, AP in NL, IMY in SE).'
+    '3. Your Rights: Right to access, erasure, restriction, and complaint to your supervisory authority (UODO in Poland).'
   ] : [
     '1. Scope: Commercial advertising catalog strictly for users aged 18+.',
     '2. Third-Party Liability: We are not the operator of linked platforms and bear no liability for external content or third-party services.',
@@ -728,7 +549,7 @@ mailEl.href = 'mailto:' + MY_EMAIL;
 
 if (!sessionStorage.getItem('age_verified_18')) document.getElementById('ageModal').style.display = 'flex';
 if (!localStorage.getItem('cookies_choice')) document.getElementById('cookieBar').style.display = 'flex';
-
+document.getElementById('countrySelect').value = currentCountry;
 render();
 </script>
 </body>
